@@ -20,7 +20,7 @@
       }
     },
     "plugins": [
- n     "expo-font"
+      "expo-font"
     ],
     "extra": {
       "eas": {
